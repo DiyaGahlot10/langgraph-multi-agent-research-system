@@ -1,0 +1,48 @@
+# ===========================
+# Core LLM
+# ===========================
+google-genai
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+
+# ===========================
+# Search Tools
+# ===========================
+tavily-python
+beautifulsoup4
+requests
+lxml
+
+# ===========================
+# Environment Variables
+# ===========================
+python-dotenv
+
+# ===========================
+# Tokenization
+# ===========================
+tiktoken
+
+# ===========================
+# Async HTTP
+# ===========================
+httpx
+aiohttp
+
+# ===========================
+# Data Validation
+# ===========================
+pydantic
+
+# ===========================
+# Logging / Utilities
+# ===========================
+rich
+typing-extensions
+
+# ===========================
+# Optional (Recommended)
+# ===========================
+langsmith
